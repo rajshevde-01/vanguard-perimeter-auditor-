@@ -1,0 +1,8 @@
+targets:
+  - 10.0.0.5
+  - 192.168.1.1
+modules:
+  zyxel_creds: true
+  manageengine_upload: true
+timeout: 5
+user_agent: "VanguardAuditor/1.0 (SOC Security Audit)"
